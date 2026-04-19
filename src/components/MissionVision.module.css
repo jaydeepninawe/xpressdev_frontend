@@ -1,0 +1,82 @@
+.section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-top: 2px solid var(--black);
+}
+
+.mission {
+  background: var(--black);
+  padding: 72px 56px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.missionTitle {
+  color: var(--white);
+}
+
+.limeItalic {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  color: var(--lime);
+}
+
+.missionText {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.42);
+  line-height: 1.78;
+}
+
+.quote {
+  border-left: 3px solid var(--lime);
+  padding-left: 20px;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.65);
+  line-height: 1.68;
+  margin-top: 8px;
+}
+
+/* Vision */
+.vision {
+  background: var(--off-white);
+  padding: 72px 56px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.visionTitle {
+  color: var(--black);
+}
+
+.visionText {
+  font-size: 0.9rem;
+  color: rgba(0, 0, 0, 0.48);
+  line-height: 1.78;
+}
+
+.quoteLight {
+  border-left: 3px solid var(--lime);
+  padding-left: 20px;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1rem;
+  color: rgba(0, 0, 0, 0.6);
+  line-height: 1.68;
+  margin-top: 8px;
+}
+
+@media (max-width: 768px) {
+  .section {
+    grid-template-columns: 1fr;
+  }
+
+  .mission,
+  .vision {
+    padding: 56px 24px;
+  }
+}

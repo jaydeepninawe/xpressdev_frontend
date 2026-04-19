@@ -1,0 +1,36 @@
+.wrap {
+  overflow: hidden;
+  background: var(--lime);
+  padding: 15px 0;
+  border-top: 2px solid var(--black);
+  border-bottom: 2px solid var(--black);
+}
+
+.track {
+  display: flex;
+  width: max-content;
+  animation: march 22s linear infinite;
+}
+
+@keyframes march {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.item {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.72rem;
+  color: var(--black);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 0 24px;
+  white-space: nowrap;
+}
+
+.sep {
+  color: rgba(0, 0, 0, 0.2);
+  font-size: 0.7rem;
+  display: flex;
+  align-items: center;
+}

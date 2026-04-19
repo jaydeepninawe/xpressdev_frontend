@@ -1,0 +1,229 @@
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 48px;
+  height: 66px;
+  background: rgba(10, 10, 10, 0.8);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-bottom: 1px solid rgba(181, 225, 42, 0.1);
+  transition:
+    background 0.35s ease,
+    border-color 0.35s ease;
+}
+
+.navScrolled {
+  background: rgba(10, 10, 10, 0.97);
+  border-bottom-color: rgba(181, 225, 42, 0.18);
+}
+
+.logo {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.35rem;
+  color: var(--lime);
+  letter-spacing: -0.025em;
+  cursor: pointer;
+  user-select: none;
+  transition: opacity 0.2s;
+}
+
+.logo:hover {
+  opacity: 0.85;
+}
+
+.logo span {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.links {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.link {
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.55);
+  padding: 8px 16px;
+  border-radius: var(--radius-sm);
+  transition: var(--transition);
+  letter-spacing: 0.01em;
+}
+
+.link:hover {
+  color: var(--white);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.cta {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.78rem;
+  background: var(--lime);
+  color: var(--black);
+  padding: 10px 22px;
+  border-radius: var(--radius-sm);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  transition: var(--transition);
+  margin-left: 8px;
+}
+
+.cta:hover {
+  background: var(--lime-dark);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 24px rgba(181, 225, 42, 0.3);
+}
+
+.cta:active {
+  transform: translateY(0);
+}
+
+/* ── HAMBURGER ── */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  padding: 6px;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+
+.hamburger:hover {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.bar {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background: var(--white);
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+.barOpen1 {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background: var(--lime);
+  border-radius: 2px;
+  transform: translateY(7px) rotate(45deg);
+  transition: all 0.3s ease;
+}
+
+.barOpen2 {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background: var(--lime);
+  border-radius: 2px;
+  opacity: 0;
+  transition: all 0.3s ease;
+}
+
+.barOpen3 {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background: var(--lime);
+  border-radius: 2px;
+  transform: translateY(-7px) rotate(-45deg);
+  transition: all 0.3s ease;
+}
+
+/* ── MOBILE MENU ── */
+.mobileMenu {
+  position: absolute;
+  top: 66px;
+  left: 0;
+  right: 0;
+  background: rgba(10, 10, 10, 0.98);
+  border-bottom: 1px solid rgba(181, 225, 42, 0.12);
+  padding: 16px 24px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  backdrop-filter: blur(18px);
+}
+
+.mobileLink {
+  font-size: 1rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.65);
+  padding: 14px 16px;
+  border-radius: var(--radius-sm);
+  text-align: left;
+  transition: var(--transition);
+}
+
+.mobileLink:hover {
+  color: var(--white);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.mobileCta {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.85rem;
+  background: var(--lime);
+  color: var(--black);
+  padding: 14px 20px;
+  border-radius: var(--radius-sm);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-top: 8px;
+  transition: var(--transition);
+}
+
+.mobileCta:hover {
+  background: var(--lime-dark);
+}
+
+@media (max-width: 768px) {
+  .nav {
+    padding: 0 20px;
+  }
+
+  .links {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+}
+
+.callBtn {
+  background: #000;
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 8px;
+  margin-left: 10px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.callBtn:hover {
+  background: #333;
+}
+
+.mobileCall {
+  display: block;
+  margin: 10px 0;
+  padding: 10px;
+  background: #000;
+  color: #fff;
+  border-radius: 8px;
+  text-align: center;
+  text-decoration: none;
+}
